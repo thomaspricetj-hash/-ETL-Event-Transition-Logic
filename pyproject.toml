@@ -1,0 +1,9 @@
+[project]
+name = "transistor4"
+version = "0.1.0"
+description = "Four-state transistor-level logic and CPU simulation"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
